@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "strife3",
+	"version": "${version}",
+	"name": "strife3",
+	"description": "Experience The Strife: Season III in Singleplayer",
+	"authors": [
+		"Pokepandamon"
+	],
+	"contact": {
+		"homepage": "https://www.conglomerate.live/",
+		"sources": "https://github.com/Pokepandamon/Strife-3"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/strife3/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"pokepandamon.strife3.Strife3"
+		],
+		"client": [
+			"pokepandamon.strife3.client.Strife3Client"
+		]
+	},
+	"mixins": [
+		"strife3.mixins.json",
+		{
+			"config": "strife3.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
