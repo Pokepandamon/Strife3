@@ -3,7 +3,8 @@
 	"package": "pokepandamon.strife3.client.mixin",
 	"compatibilityLevel": "JAVA_25",
 	"client": [
-		"ExampleClientMixin"
+		"MixinPanorama",
+		"MixinMusics"
 	],
 	"injectors": {
 		"defaultRequire": 1

@@ -1,0 +1,212 @@
+{
+  "ambient_underwater_shallows": {
+    "sounds": [
+      {
+        "name": "strife3:ambient/shallows",
+        "stream": true
+      }
+    ]
+  },
+  "ambient_underwater_lush": {
+    "sounds": [
+      {
+        "name": "strife3:ambient/lush",
+        "stream": true
+      }
+    ]
+  },
+  "ambient_underwater_deep": {
+    "sounds": [
+      {
+        "name": "strife3:ambient/deep",
+        "stream": true
+      }
+    ]
+  },
+  "ambient_underwater_deep_optic": {
+    "sounds": [
+      {
+        "name": "strife3:ambient/deep_optic_underwater",
+        "stream": true
+      }
+    ]
+  },
+  "ambient_above_water_deep_optic": {
+    "sounds": [
+      {
+        "name": "strife3:ambient/deep_optic_above_water",
+        "stream": true
+      }
+    ]
+  },
+  "ambient_above_water": {
+    "sounds": [
+      {
+        "name": "strife3:ambient/above_water",
+        "stream": true
+      }
+    ]
+  },
+  "song_shallows": {
+    "sounds": [
+      {
+        "name": "strife3:song/shallows1",
+        "stream": true
+      },
+      {
+        "name": "strife3:song/shallows2",
+        "stream": true
+      },
+      {
+        "name": "strife3:song/shallows3",
+        "stream": true
+      },
+      {
+        "name": "strife3:song/shallows4",
+        "stream": true
+      },
+      {
+        "name": "strife3:song/shallows5",
+        "stream": true
+      },
+      {
+        "name": "strife3:song/shallows6",
+        "stream": true
+      },
+      {
+        "name": "strife3:song/shallows7",
+        "stream": true
+      },
+      {
+        "name": "strife3:song/shallows8",
+        "stream": true
+      }
+    ]
+  },
+  "song_lush": {
+    "sounds": [
+      {
+        "name": "strife3:song/lush1",
+        "stream": true
+      },
+      {
+        "name": "strife3:song/lush2",
+        "stream": true
+      },
+      {
+        "name": "strife3:song/lush3",
+        "stream": true
+      },
+      {
+        "name": "strife3:song/lush4",
+        "stream": true
+      },
+      {
+        "name": "strife3:song/lush5",
+        "stream": true
+      },
+      {
+        "name": "strife3:song/lush6",
+        "stream": true
+      },
+      {
+        "name": "strife3:song/lush7",
+        "stream": true
+      }
+    ]
+  },
+  "song_deep": {
+    "sounds": [
+      {
+        "name": "strife3:song/deep1",
+        "stream": true
+      },
+      {
+        "name": "strife3:song/deep2",
+        "stream": true
+      },
+      {
+        "name": "strife3:song/deep3",
+        "stream": true
+      },
+      {
+        "name": "strife3:song/deep4",
+        "stream": true
+      },
+      {
+        "name": "strife3:song/deep5",
+        "stream": true
+      },
+      {
+        "name": "strife3:song/deep6",
+        "stream": true
+      },
+      {
+        "name": "strife3:song/deep7",
+        "stream": true
+      }
+    ]
+  },
+  "song_surface": {
+    "subtitle": "sound.strife3.song.surface",
+    "sounds": [
+      {
+        "name": "strife3:song/surface",
+        "stream": true
+      }
+    ]
+  },
+  "song_victory1": {
+    "subtitle": "sound.strife3.song.victory1",
+    "sounds": [
+      {
+        "name": "strife3:song/victory1",
+        "stream": true
+      }
+    ]
+  },
+  "song_victory2": {
+    "subtitle": "sound.strife3.song.victory2",
+    "sounds": [
+      {
+        "name": "strife3:song/victory2",
+        "stream": true
+      }
+    ]
+  },
+  "song_deep_optic": {
+    "subtitle": "sound.strife3.song.deep_optic",
+    "sounds": [
+      {
+        "name": "strife3:song/deep_optic",
+        "stream": true
+      }
+    ]
+  },
+  "song_boss_battle": {
+    "subtitle": "sound.strife3.song.boss_battle",
+    "sounds": [
+      {
+        "name": "strife3:song/boss_battle",
+        "stream": true
+      }
+    ]
+  },
+  "ether_tablet": {
+    "subtitle": "item.strife3.ether_tablet.sound_effect",
+    "sounds": [
+      {
+        "name": "minecraft:block/end_portal/endportal"
+      }
+    ]
+  },
+  "elevator": {
+    "subtitle": "sound.strife3.elevator",
+    "sounds": [
+      {
+        "name": "strife3:song/elevator",
+        "stream": true
+      }
+    ]
+  }
+}
