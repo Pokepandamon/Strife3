@@ -2,6 +2,7 @@ package pokepandamon.strife3;
 
 import net.fabricmc.api.ModInitializer;
 
+import net.fabricmc.fabric.api.client.screen.v1.Screens;
 import net.minecraft.resources.Identifier;
 
 import org.slf4j.Logger;
