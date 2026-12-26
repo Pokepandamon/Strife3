@@ -5,7 +5,10 @@
 	"client": [
 		"MixinPanorama",
 		"MixinMusics",
-		"MixinSplashOverlay"
+		"MixinSplashOverlay",
+		"MixinWorldCreationUiState",
+		"MixinGameTab",
+		"MixinCreateWorldScreen"
 	],
 	"injectors": {
 		"defaultRequire": 1
