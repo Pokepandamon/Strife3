@@ -1,10 +1,10 @@
-package pokepandamon.strife3.client.music;
+package pokepandamon.strife3.music;
 
 
 import net.minecraft.sounds.SoundEvent;
 import pokepandamon.strife3.Strife3;
 
-import static pokepandamon.strife3.client.music.MasterMusic.registerSound;
+import static pokepandamon.strife3.music.MasterMusic.registerSound;
 
 public class SoundEffects {
     /*public static final Identifier ABOVE_WATER_ID = Identifier.of(Strife3.MOD_ID, "ambient_test");

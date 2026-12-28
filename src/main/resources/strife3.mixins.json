@@ -3,7 +3,7 @@
 	"package": "pokepandamon.strife3.mixin",
 	"compatibilityLevel": "JAVA_25",
 	"mixins": [
-		"ExampleMixin"
+		"MixinPlayer"
 	],
 	"injectors": {
 		"defaultRequire": 1

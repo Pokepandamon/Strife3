@@ -20,6 +20,9 @@
 		],
 		"client": [
 			"pokepandamon.strife3.client.Strife3Client"
+		],
+		"fabric-datagen": [
+			"pokepandamon.strife3.datagen.Strife3DataGenerator"
 		]
 	},
 	"mixins": [

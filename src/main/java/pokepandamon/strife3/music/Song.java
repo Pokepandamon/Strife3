@@ -1,4 +1,4 @@
-package pokepandamon.strife3.client.music;
+package pokepandamon.strife3.music;
 
 import net.minecraft.core.Holder;
 import net.minecraft.core.Registry;

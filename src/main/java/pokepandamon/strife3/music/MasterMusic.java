@@ -1,8 +1,7 @@
-package pokepandamon.strife3.client.music;
+package pokepandamon.strife3.music;
 
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.sounds.SoundEvent;
 import pokepandamon.strife3.Strife3;
